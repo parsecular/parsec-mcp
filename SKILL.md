@@ -177,6 +177,19 @@ claude mcp add parsec -- env PARSEC_API_KEY=pk_live_... npx -y parsec-mcp
 - "Open a live feed for the ETH price market"
 - "Am I set up to trade?"
 
+## Pricing & Rate Limits
+
+Free tier included — no credit card required.
+
+| Tier | Price | Requests/sec | Burst | Monthly Quota | WS Subscriptions | Orderbook Depth | History |
+|------|-------|-------------|-------|--------------|-------------------|-----------------|---------|
+| **Free** | $0 | 5 | 5 | 10,000 | 3 | 10 levels | 5 days |
+| **Pro** | $75/mo | 60 | 120 | 5,000,000 | 500 | 100 levels | 30 days |
+| **Scale** | $250/mo | 200 | 400 | Unlimited | 2,000 | 100 levels | Unlimited |
+| **Enterprise** | Custom | Custom | Custom | Unlimited | Custom | Custom | Unlimited |
+
+Sign up at [app.parsecapi.com](https://app.parsecapi.com).
+
 ## Docs
 
 Full documentation: [docs.parsecapi.com](https://docs.parsecapi.com)
