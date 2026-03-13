@@ -2,7 +2,7 @@
 
 [skills.sh](https://skills.sh) skill for **Parsec** — the unified prediction market trading platform.
 
-This skill teaches AI coding agents how to set up and use the Parsec MCP server for trading and monitoring prediction markets across **Polymarket**, **Kalshi**, **Opinion**, **Limitless**, and **PredictFun**.
+This skill teaches AI coding agents how to set up and use the Parsec MCP server for trading and monitoring prediction markets across All Exchanges.
 
 ## Install
 
